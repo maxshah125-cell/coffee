@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Max Cafe — Austin's Finest Artisan Café</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav id="navbar">
+  <div class="logo">
+    <span class="logo-icon">☕</span>
+    Max Cafe
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#specials">Specials</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#visit">Visit Us</a></li>
+    <li><button class="btn-order">Order Now</button></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+
+  <div class="circle c1"></div>
+  <div class="circle c2"></div>
+  <div class="circle c3"></div>
+
+  <div class="hero-left">
+    <p class="eyebrow">Austin's Finest Artisan Café</p>
+    <h1 class="hero-title">
+      Max Cafe.<br>
+      <em>Cozy Moments.</em>
+    </h1>
+    <p class="hero-subtitle">Experience handcrafted coffee made with passion.</p>
+    <div class="hero-buttons">
+      <button class="btn-primary">View Menu</button>
+      <button class="btn-secondary">Visit Us</button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="coffee-frame">
+      <div class="top-badge">
+        <span>⭐ Austin's #1 Café</span>
+      </div>
+      <div class="coffee-img-wrap">
+        <div class="coffee-placeholder">
+            <img src="coffee.png" alt="">
+          <div class="steam">
+            <div class="steam-line"></div>
+            <div class="steam-line"></div>
+            <div class="steam-line"></div>
+          </div>
+          <svg class="cup-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="100" cy="170" rx="70" ry="14" fill="#4a1e08" opacity="0.8"/>
+            <ellipse cx="100" cy="166" rx="62" ry="10" fill="#5c2a0f"/>
+            <path d="M45 100 Q42 160 100 165 Q158 160 155 100 Z" fill="#3a1506"/>
+            <path d="M45 100 Q48 105 100 108 Q152 105 155 100 L148 80 Q148 75 100 72 Q52 75 52 80 Z" fill="#5a2510"/>
+            <ellipse cx="100" cy="80" rx="48" ry="10" fill="#6b3015"/>
+            <ellipse cx="100" cy="78" rx="44" ry="8" fill="#7a3820"/>
+            <ellipse cx="100" cy="78" rx="40" ry="7" fill="#c8a06a" opacity="0.9"/>
+            <ellipse cx="100" cy="78" rx="28" ry="5" fill="#d4aa78" opacity="0.6"/>
+            <path d="M80 76 Q100 70 120 76" stroke="#e8c898" stroke-width="1.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+            <path d="M155 105 Q175 105 175 125 Q175 145 155 145" stroke="#5a2510" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <path d="M155 105 Q168 105 168 125 Q168 145 155 145" stroke="#6b3015" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </svg>
+          <div class="latte-art"></div>
+        </div>
+      </div>
+      <div class="accent-ring"></div>
+      <div class="accent-dot"></div>
+      <div class="floating-badge">
+        <span class="badge-num">12+</span>
+        <span class="badge-text">Brew Varieties</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <span class="pill">Our Story</span>
+    <div class="about-grid">
+
+      <!-- Left: visual cards -->
+      <div class="about-visual">
+        <div class="about-est-badge">
+          <span class="est-label">EST.</span>
+          <span class="est-year">2015</span>
+        </div>
+        <div class="about-main-card">
+          <img src="3.jpg" alt="Detail">
+          <div class="about-rings">
+            <div class="aring aring-1"></div>
+            <div class="aring aring-2"></div>
+            <div class="aring aring-3"></div>
+          </div>
+          <span class="about-card-label">Our Story</span>
+        </div>
+        <div class="about-sub-card">
+          <img src="2.jpg" alt="Detail">
+          <div class="sub-card-arch"></div>
+        </div>
+      </div>
+
+      <!-- Right: text -->
+      <div class="about-text">
+        <h2 class="section-title">Where Every Cup <em>Tells a Story</em></h2>
+        <p>Born from a love of exceptional coffee and a desire to create a true community gathering place, Max Cafe opened its doors in 2015 on the vibrant streets of Austin, TX.</p>
+        <p>We source our beans directly from family-owned farms across Ethiopia, Colombia, and Guatemala — roasted in-house to bring out the most nuanced flavors. Every espresso pulled, every latte steamed, every cold brew crafted is a small act of artistry.</p>
+        <p>Fresh pastries arrive daily from our partner bakery. Our ingredients are seasonal, local where possible, and always chosen with care. Because you deserve more than just coffee — you deserve a moment.</p>
+        <div class="about-divider"></div>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">9+</span>
+            <span class="stat-label">Years of Brewing</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">12</span>
+            <span class="stat-label">Bean Origins</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4k+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ SPECIALS ══ -->
+<section class="specials" id="specials">
+  <div class="section-inner">
+    <div class="section-header-center">
+      <span class="pill pill-gold">Signature Drinks</span>
+      <h2 class="section-title light">Our Most <em>Loved</em> Creations</h2>
+    </div>
+    <div class="specials-grid">
+
+      <!-- Card 1: The Brew Crafter -->
+      <div class="spec3d-wrap">
+        <div class="spec3d-card spec3d-card--amber" data-tilt>
+          <span class="spec3d-num">01</span>
+          <span class="spec3d-badge badge-gold">BESTSELLER</span>
+          <div class="spec3d-img-wrap">
+            <img src="product1.png" class="spec3d-cup-img" alt="Brew Crafter">
+          </div>
+          <div class="spec3d-body">
+            <div class="spec3d-meta">
+              <span class="spec3d-tag">from</span>
+              <span class="spec3d-price">$7.50</span>
+            </div>
+            <h3 class="spec3d-name">The Brew Crafter</h3>
+            <p class="spec3d-desc">Double ristretto &amp; brown sugar syrup</p>
+          </div>
+          <div class="spec3d-shine"></div>
+        </div>
+      </div>
+
+      <!-- Card 2: Sunset Golden Latte -->
+      <div class="spec3d-wrap">
+        <div class="spec3d-card spec3d-card--purple" data-tilt>
+          <span class="spec3d-num">02</span>
+          <span class="spec3d-badge badge-outline">SEASONAL</span>
+          <div class="spec3d-img-wrap">
+            <img src="product2.png" class="spec3d-cup-img" alt="Brew Crafter">
+          </div>
+          <div class="spec3d-body">
+            <div class="spec3d-meta">
+              <span class="spec3d-tag">from</span>
+              <span class="spec3d-price">$7.00</span>
+            </div>
+            <h3 class="spec3d-name">Sunset Golden Latte</h3>
+            <p class="spec3d-desc">Turmeric, ginger &amp; cinnamon bark</p>
+          </div>
+          <div class="spec3d-shine"></div>
+        </div>
+      </div>
+
+      <!-- Card 3: Midnight Nitro -->
+      <div class="spec3d-wrap">
+        <div class="spec3d-card spec3d-card--teal" data-tilt>
+          <span class="spec3d-num">03</span>
+          <span class="spec3d-badge badge-dark">STAFF PICK</span>
+          <div class="spec3d-img-wrap">
+            <img src="product3.png" class="spec3d-cup-img" alt="Brew Crafter">
+          </div>
+          <div class="spec3d-body">
+            <div class="spec3d-meta">
+              <span class="spec3d-tag">from</span>
+              <span class="spec3d-price">$8.00</span>
+            </div>
+            <h3 class="spec3d-name">Midnight Nitro</h3>
+            <p class="spec3d-desc">24-hr cold brew &amp; nitrogen charged</p>
+          </div>
+          <div class="spec3d-shine"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ MENU ══ -->
+<section class="menu" id="menu">
+  <div class="section-inner">
+    <span class="pill">Full Menu</span>
+    <h2 class="section-title">Crafted for <em>Every Craving</em></h2>
+
+    <div class="menu-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="espresso">Espresso</button>
+      <button class="filter-btn" data-filter="cappuccino">Cappuccino</button>
+      <button class="filter-btn" data-filter="latte">Latte</button>
+      <button class="filter-btn" data-filter="cold-brew">Cold Brew</button>
+      <button class="filter-btn" data-filter="pastry">Pastries</button>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="menu-card" data-category="espresso">
+        <span class="menu-icon">☕</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Classic Espresso</div>
+          <div class="menu-price">$3.50</div>
+        </div>
+        <p class="menu-desc">Single origin shot, rich crema, intense and velvety finish.</p>
+        <span class="menu-tag">ESPRESSO</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="espresso">
+        <span class="menu-icon">☕</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Double Shot</div>
+          <div class="menu-price">$4.50</div>
+        </div>
+        <p class="menu-desc">Two pulls of Ethiopian Yirgacheffe for extra depth and aroma.</p>
+        <span class="menu-tag">ESPRESSO</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="espresso">
+        <span class="menu-icon">☕</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Ristretto</div>
+          <div class="menu-price">$4.00</div>
+        </div>
+        <p class="menu-desc">Shorter, sweeter pull with concentrated sweetness and no bitterness.</p>
+        <span class="menu-tag">ESPRESSO</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="cappuccino">
+        <span class="menu-icon">🥛</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Classic Cappuccino</div>
+          <div class="menu-price">$5.00</div>
+        </div>
+        <p class="menu-desc">Equal parts espresso, steamed milk, and velvety microfoam.</p>
+        <span class="menu-tag">CAPPUCCINO</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="cappuccino">
+        <span class="menu-icon">🥛</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Dry Cappuccino</div>
+          <div class="menu-price">$5.00</div>
+        </div>
+        <p class="menu-desc">More foam, less milk — bold espresso shines through a cloud of air.</p>
+        <span class="menu-tag">CAPPUCCINO</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="cappuccino">
+        <span class="menu-icon">🥛</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Spiced Cappuccino</div>
+          <div class="menu-price">$5.75</div>
+        </div>
+        <p class="menu-desc">House blend with cinnamon and cardamom, dusted with nutmeg.</p>
+        <span class="menu-tag">CAPPUCCINO</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="latte">
+        <span class="menu-icon">🍵</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Classic Latte</div>
+          <div class="menu-price">$5.50</div>
+        </div>
+        <p class="menu-desc">Smooth espresso with silky steamed milk and a delicate art pour.</p>
+        <span class="menu-tag">LATTE</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="latte">
+        <span class="menu-icon">🍵</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Vanilla Bean Latte</div>
+          <div class="menu-price">$6.25</div>
+        </div>
+        <p class="menu-desc">Real Madagascar vanilla with oat milk and a two-shot base.</p>
+        <span class="menu-tag">LATTE</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card menu-card-popular" data-category="latte">
+        <div class="popular-flag">★ Popular</div>
+        <span class="menu-icon">🌿</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Golden Turmeric Latte</div>
+          <div class="menu-price">$6.50</div>
+        </div>
+        <p class="menu-desc">Coconut milk, turmeric, ginger & black pepper — warming and vibrant.</p>
+        <span class="menu-tag">LATTE</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="cold-brew">
+        <span class="menu-icon">🧊</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Original Cold Brew</div>
+          <div class="menu-price">$5.50</div>
+        </div>
+        <p class="menu-desc">18-hour steep, smooth and bold with zero bitterness.</p>
+        <span class="menu-tag">COLD BREW</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="cold-brew">
+        <span class="menu-icon">💨</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Nitro Cold Brew</div>
+          <div class="menu-price">$6.50</div>
+        </div>
+        <p class="menu-desc">Nitrogen-infused for a creamy, cascading draft experience.</p>
+        <span class="menu-tag">COLD BREW</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="cold-brew">
+        <span class="menu-icon">🍬</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Brown Sugar Cold Brew</div>
+          <div class="menu-price">$6.75</div>
+        </div>
+        <p class="menu-desc">Cold brew over ice with brown sugar syrup and oat milk foam.</p>
+        <span class="menu-tag">COLD BREW</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="pastry">
+        <span class="menu-icon">🥐</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Butter Croissant</div>
+          <div class="menu-price">$4.00</div>
+        </div>
+        <p class="menu-desc">Flaky, golden, baked fresh daily from our partner bakery.</p>
+        <span class="menu-tag">PASTRY</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="pastry">
+        <span class="menu-icon">🍞</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Cinnamon Roll</div>
+          <div class="menu-price">$4.50</div>
+        </div>
+        <p class="menu-desc">Soft and pillowy with house-made cream cheese glaze.</p>
+        <span class="menu-tag">PASTRY</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+      <div class="menu-card" data-category="pastry">
+        <span class="menu-icon">🍫</span>
+        <div class="menu-card-top">
+          <div class="menu-name">Almond Biscotti</div>
+          <div class="menu-price">$3.75</div>
+        </div>
+        <p class="menu-desc">Crunchy Italian-style biscotti, perfect paired with espresso.</p>
+        <span class="menu-tag">PASTRY</span>
+        <button class="btn-add">+ Add</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALLERY ══ -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <span class="pill">Our Space</span>
+    <h2 class="section-title">A Place to <em>Belong</em></h2>
+  </div>
+  <div class="gallery-grid">
+
+    <div class="gal-item gal-dark gal-tall">
+      <img src="place1.jpg" alt="Interior">
+      <span class="gal-label">Interior</span>
+    </div>
+
+    <div class="gal-item gal-dark">
+      <img src="place2.jpg" alt="Pour Over">
+      <span class="gal-label">Pour Over</span>
+    </div>
+
+    <div class="gal-item gal-cream">
+      <img src="place3.jpg" alt="Latte Art">
+      <span class="gal-label gal-label-dark">Latte Art</span>
+    </div>
+
+    <div class="gal-item gal-mid gal-tall">
+      <img src="place4.png" alt="Shelves">
+      <span class="gal-label">Shelves</span>
+    </div>
+
+    <div class="gal-item gal-warm">
+      <img src="place5.jpg" alt="Counter">
+      <span class="gal-label gal-label-dark">Counter</span>
+    </div>
+
+    <div class="gal-item gal-dark">
+      <img src="place6.jpg" alt="Terrace">
+      <span class="gal-label">Terrace</span>
+    </div>
+
+    <div class="gal-item gal-dark gal-wide">
+      <img src="place8.jpg" alt="Community Space">
+      <span class="gal-label">Community Space</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ REVIEWS ══ -->
+<section class="reviews" id="reviews">
+  <div class="section-inner">
+    <div class="section-header-center">
+      <span class="pill">Reviews</span>
+      <h2 class="section-title">What Our Guests <em>Say</em></h2>
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Hands down the best espresso I've had outside of Italy. The baristas know their craft. It's become my daily ritual and I wouldn't have it any other way."</p>
+        <div class="reviewer">
+          <div class="reviewer-av">S</div>
+          <div>
+            <div class="reviewer-name">Sarah M.</div>
+            <div class="reviewer-loc">Austin, TX — Regular since 2019</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The Midnight Nitro changed my entire perspective on cold brew. It's not just coffee, it's theatre. I bring every out-of-town visitor here first thing."</p>
+        <div class="reviewer">
+          <div class="reviewer-av">J</div>
+          <div>
+            <div class="reviewer-name">James K.</div>
+            <div class="reviewer-loc">Austin, TX — Food Blogger</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The Golden Turmeric Latte is absolutely divine. Warm, aromatic, and not too sweet. I love that they use real spices. Plus the interior is gorgeous!"</p>
+        <div class="reviewer">
+          <div class="reviewer-av">A</div>
+          <div>
+            <div class="reviewer-name">Aisha R.</div>
+            <div class="reviewer-loc">Austin, TX — Interior Designer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I've tried coffee shops across the US and Max Cafe is something special. The care they put into sourcing beans and training their baristas is unmatched."</p>
+        <div class="reviewer">
+          <div class="reviewer-av">M</div>
+          <div>
+            <div class="reviewer-name">Marco T.</div>
+            <div class="reviewer-loc">Austin, TX — Traveler</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Incredible pastries and the atmosphere is perfect for remote work. I come in three days a week and the team always remembers my order. That personal touch means everything."</p>
+        <div class="reviewer">
+          <div class="reviewer-av">R</div>
+          <div>
+            <div class="reviewer-name">Ryan O.</div>
+            <div class="reviewer-loc">Austin, TX — Remote Worker</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The butter croissant paired with the classic cappuccino is an experience I look forward to every weekend. Perfect ratio of foam, right temperature, always consistent."</p>
+        <div class="reviewer">
+          <div class="reviewer-av">L</div>
+          <div>
+            <div class="reviewer-name">Lisa D.</div>
+            <div class="reviewer-loc">Austin, TX — Regular</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ VISIT US ══ -->
+<section class="visit" id="visit">
+  <div class="section-inner">
+    <div class="section-header-center">
+      <span class="pill">Find Us</span>
+      <h2 class="section-title">Come Say <em>Hello</em></h2>
+    </div>
+    <div class="visit-grid">
+
+      <div class="visit-info">
+        <div class="visit-item">
+          <div class="visit-icon">📍</div>
+          <div>
+            <div class="visit-label">Address</div>
+            <div class="visit-val">Lou Neff Rd<br>Austin, TX, USA</div>
+          </div>
+        </div>
+        <div class="visit-item">
+          <div class="visit-icon">📞</div>
+          <div>
+            <div class="visit-label">Phone</div>
+            <div class="visit-val">567 567 8898-11</div>
+          </div>
+        </div>
+        <div class="visit-item">
+          <div class="visit-icon">🕐</div>
+          <div>
+            <div class="visit-label">Opening Hours</div>
+            <div class="visit-val">Monday – Sunday<br>9:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+        <div class="visit-item">
+          <div class="visit-icon">✉️</div>
+          <div>
+            <div class="visit-label">Email</div>
+            <div class="visit-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="462e232a2a29062b273e252720236825292b">[email&#160;protected]</a></div>
+          </div>
+        </div>
+        <div class="visit-note">
+          Walk-ins welcome. For groups of 8+, we recommend calling ahead. We also offer private event bookings — ask your barista for details.
+        </div>
+      </div>
+
+      <div class="visit-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3444.0!2d-97.765!3d30.262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b500c02ba4d3%3A0x8e7b9f03e91ad8e5!2sLou%20Neff%20Rd%2C%20Austin%2C%20TX%2078746!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Max Cafe Location">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        <span class="logo-icon">☕</span>
+        Max Cafe
+      </div>
+      <p class="footer-tagline">Austin's finest artisan café since 2015.</p>
+    </div>
+    <div class="footer-links-group">
+      <span class="footer-group-label">Navigate</span>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#specials">Specials</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Us</a>
+    </div>
+    <div class="footer-links-group">
+      <span class="footer-group-label">Contact</span>
+      <span>Lou Neff Rd, Austin TX</span>
+      <span>567 567 8898-11</span>
+      <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b0d8d5dcdcdff0ddd1c8d3d1d6d59ed3dfdd">[email&#160;protec
